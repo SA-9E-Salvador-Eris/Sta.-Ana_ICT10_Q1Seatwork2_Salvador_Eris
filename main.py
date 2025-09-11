@@ -59,31 +59,31 @@ menu_prices = {
     "Soda": 50.99,
     "Magic Elixir": 350.00,
     "Fried Chicken": 130.99,
-    "Pork Soda": 41.60
-    "Sword": 20.00
-    "Axe": 25.00
-    "Crossbow": 30.00
-    "Wand": 200.00
-    "Raygun": 500.00
-    "Really cool looking kazoo": 30.00
-    "King": 20000.00
-    "Demon Hunter": 13.00
-    "Knight": 500.00
-    "Mage": 0.00 
-    "Pablo": 10000.00
-    "Sorceress": 900.00
-    "Magic lamp": 20.00
-    "Immortality Pendant": 10000.00
-    "Powerful Space Crystals": 300.00
-    "Pablos rent money": 1.00
-    "Arctic Monkeys Whatever People Say I Am, Thats What Im Not Vinyl LP": 1500.00
-    "Glass Animals How to Be a Human Being Limited Edition Vinyl": 1500.00
-    "Radiohead In Rainbows LP": 3000.00
-    "Peppa Pig Sing-Along Playlist CD LImited Edition": 12000.00
-    "Kpop Demon Hunters Motion Picture Soundtrack LP with Bonus Tracks": 5000.00
-    "matches": 15000.00
-    "shrek ice cream": 100000.00
-    "Davey Jones Locker key": 5.00
+    "Pork Soda": 41.60,
+    "Sword": 20.00,
+    "Axe": 25.00,
+    "Crossbow": 30.00,
+    "Wand": 200.00,
+    "Raygun": 500.00,
+    "Really cool looking kazoo": 30.00,
+    "King": 20000.00,
+    "Demon Hunter": 13.00,
+    "Knight": 500.00,
+    "Mage": 0.00,
+    "Pablo": 10000.00,
+    "Sorceress": 900.00,
+    "Magic lamp": 20.00,
+    "Immortality Pendant": 10000.00,
+    "Powerful Space Crystals": 300.00,
+    "Pablos rent money": 1.00,
+    "Arctic Monkeys Whatever People Say I Am, Thats What Im Not Vinyl LP": 1500.00,
+    "Glass Animals How to Be a Human Being Limited Edition Vinyl": 1500.00,
+    "Radiohead In Rainbows LP": 3000.00,
+    "Peppa Pig Sing-Along Playlist CD LImited Edition": 12000.00,
+    "Kpop Demon Hunters Motion Picture Soundtrack LP with Bonus Tracks": 5000.00,
+    "matches": 15000.00,
+    "shrek ice cream": 100000.00,
+    "Davey Jones Locker key": 5.00,
     "Portal to the Shadow Realm": 30.00
 
 }
@@ -129,13 +129,13 @@ display(f"₱{menu_prices['Magic Elixir']:.2f}", target="price14")
 display(product_names[4], target="prod15")
 display(f"₱{menu_prices['Fried Chicken']:.2f}", target="price15")
 display(beverages[3], target="prod16")
-display(f"₱{menu_prices['Pork Soda']:.2f}", target="price16")\
+display(f"₱{menu_prices['Pork Soda']:.2f}", target="price16")
 display(weapons[0], target="prod17")
 display(f"₱{menu_prices['Sword']:.2f}", target="price17")
 display(weapons[1], target="prod18")
-display(f"₱{menu_prices['Axe']:.2f}", target="price18
+display(f"₱{menu_prices['Axe']:.2f}", target="price18)
 display(weapons[2], target="prod19")
-display(f"₱{menu_prices['Crossbow']:.2f}", target="price19
+display(f"₱{menu_prices['Crossbow']:.2f}", target="price19)
 display(weapons[3], target="prod20")
 display(f"₱{menu_prices['Wand']:.2f}", target="price20")
 display(weapons[4], target="prod21")
@@ -190,4 +190,5 @@ display(f"Open: {business_hours[0]} - {business_hours[1]}", target="openingHours
 
 
 # Display order type
+
 display(f"Dine-in Available", target="orderType")
